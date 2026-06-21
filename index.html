@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Banda Escolar Shop</title>
+
+<style>
+    *{
+        box-sizing: border-box;
+        margin:0;
+        padding:0;
+        font-family: Arial, sans-serif;
+    }
+
+    body{
+        background:#f5f5f5;
+        color:#333;
+    }
+
+    header{
+        background:linear-gradient(135deg,#1f2937,#374151);
+        color:white;
+        text-align:center;
+        padding:30px 20px;
+    }
+
+    header h1{
+        margin-bottom:10px;
+    }
+
+    nav{
+        background:#111827;
+        display:flex;
+        justify-content:center;
+        flex-wrap:wrap;
+    }
+
+    nav a{
+        color:white;
+        text-decoration:none;
+        padding:15px 20px;
+        transition:0.3s;
+    }
+
+    nav a:hover{
+        background:#374151;
+    }
+
+    .banner{
+        background:url('https://images.unsplash.com/photo-1511379938547-c1f69419868d?w=1200') center/cover;
+        height:300px;
+        display:flex;
+        align-items:center;
+        justify-content:center;
+        color:white;
+        text-align:center;
+    }
+
+    .banner div{
+        background:rgba(0,0,0,0.5);
+        padding:20px;
+        border-radius:10px;
+    }
+
+    .contenedor{
+        width:90%;
+        max-width:1200px;
+        margin:40px auto;
+    }
+
+    .titulo-seccion{
+        margin-bottom:20px;
+        color:#1f2937;
+    }
+
+    .grid{
+        display:grid;
+        grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+        gap:20px;
+    }
+
+    .card{
+        background:white;
+        border-radius:12px;
+        overflow:hidden;
+        box-shadow:0 3px 10px rgba(0,0,0,0.15);
+    }
+
+    .card img{
+        width:100%;
+        height:200px;
+        object-fit:cover;
+    }
+
+    .card-content{
+        padding:15px;
+    }
+
+    .card-content h3{
+        margin-bottom:10px;
+    }
+
+    .precio{
+        color:#0f766e;
+        font-size:22px;
+        font-weight:bold;
+        margin:10px 0;
+    }
+
+    .boton{
+        display:inline-block;
+        background:#2563eb;
+        color:white;
+        padding:10px 15px;
+        border-radius:8px;
+        text-decoration:none;
+    }
+
+    .boton:hover{
+        background:#1d4ed8;
+    }
+
+    footer{
+        margin-top:50px;
+        background:#111827;
+        color:white;
+        text-align:center;
+        padding:25px;
+    }
+</style>
+</head>
+<body>
+
+<header>
+    <h1>🎺 Banda Escolar Shop</h1>
+    <p>Todo para tu banda de guerra y banda escolar</p>
+</header>
+
+<nav>
+    <a href="#sobre">Sobre Nosotros</a>
+    <a href="#partituras">Partituras</a>
+    <a href="#accesorios">Accesorios</a>
+    <a href="#productos">Productos</a>
+</nav>
+
+<section class="banner">
+    <div>
+        <h2>Pasión por la música escolar</h2>
+        <p>Encuentra partituras, accesorios e instrumentos.</p>
+    </div>
+</section>
+
+<div class="contenedor">
+
+    <section id="sobre">
+        <h2 class="titulo-seccion">🎶 Sobre las Bandas Escolares</h2>
+
+        <p>
+            Las bandas escolares fomentan la disciplina,
+            el trabajo en equipo y el amor por la música.
+            Son una tradición importante en ceremonias,
+            concursos y eventos cívicos.
+        </p>
+    </section>
+
+    <br><br>
+
+    <section id="partituras">
+        <h2 class="titulo-seccion">🎼 Partituras Recomendadas</h2>
+
+        <div class="grid">
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1514119412350-e174d90d280e?w=800">
+                <div class="card-content">
+                    <h3>Marcha de Honor</h3>
+                    <p>Partitura ideal para desfiles escolares.</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1465847899084-d164df4dedc6?w=800">
+                <div class="card-content">
+                    <h3>Toque de Bandera</h3>
+                    <p>Uno de los repertorios más utilizados.</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <br><br>
+
+    <section id="accesorios">
+        <h2 class="titulo-seccion">🥁 Accesorios</h2>
+
+        <div class="grid">
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1519892300165-cb5542fb47c7?w=800">
+                <div class="card-content">
+                    <h3>Baquetas Profesionales</h3>
+                    <p>Mayor resistencia y mejor agarre.</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?w=800">
+                <div class="card-content">
+                    <h3>Atriles</h3>
+                    <p>Prácticos y fáciles de transportar.</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?w=800">
+                <div class="card-content">
+                    <h3>Correas para Tambor</h3>
+                    <p>Comodidad durante ensayos y desfiles.</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <br><br>
+
+    <section id="productos">
+        <h2 class="titulo-seccion">🛍️ Productos Destacados</h2>
+
+        <div class="grid">
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1511379938547-c1f69419868d?w=800">
+                <div class="card-content">
+                    <h3>Tambor Escolar</h3>
+                    <p>Ideal para bandas de guerra.</p>
+
+                    <div class="precio">$1,850 MXN</div>
+
+                    <a href="#" class="boton">
+                        Comprar
+                    </a>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=800">
+                <div class="card-content">
+                    <h3>Par de Baquetas</h3>
+                    <p>Madera de excelente calidad.</p>
+
+                    <div class="precio">$180 MXN</div>
+
+                    <a href="#" class="boton">
+                        Comprar
+                    </a>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1507838153414-b4b713384a76?w=800">
+                <div class="card-content">
+                    <h3>Juego de Platillos</h3>
+                    <p>Sonido potente y duradero.</p>
+
+                    <div class="precio">$2,500 MXN</div>
+
+                    <a href="#" class="boton">
+                        Comprar
+                    </a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+</div>
+
+<footer>
+    <p>© 2026 Banda Escolar Shop</p>
+    <p>Sitio demostrativo sobre bandas escolares.</p>
+</footer>
+
+</body>
+</html>
